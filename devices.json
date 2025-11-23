@@ -1,0 +1,34 @@
+[
+  {
+    "device_id": "dev-F1-R1-AC",
+    "room": "F1-R1",
+    "name": "AC Unit 1",
+    "type": "AC",
+    "status": "OFF",
+    "icon": "\u2744\ufe0f"
+  },
+  {
+    "device_id": "dev-F1-R2-AC",
+    "room": "F1-R2",
+    "name": "AC Unit 2",
+    "type": "AC",
+    "status": "OFF",
+    "icon": "\u2744\ufe0f"
+  },
+  {
+    "device_id": "dev-F2-R1-AC",
+    "room": "F2-R1",
+    "name": "AC Unit 3",
+    "type": "AC",
+    "status": "OFF",
+    "icon": "\u2744\ufe0f"
+  },
+  {
+    "device_id": "dev-F2-R2-AC",
+    "room": "F2-R2",
+    "name": "AC Unit 4",
+    "type": "AC",
+    "status": "OFF",
+    "icon": "\u2744\ufe0f"
+  }
+]
